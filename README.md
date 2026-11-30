@@ -4,6 +4,8 @@
 
 <h1>👋 Hi, I'm ShaonPro</h1>
 
+Mahmudul Hasan Shaon (ShaonPro) is a software developer and ethical hacker from Dhaka, Bangladesh: Founder & CEO of TheDevGarden and CTO at Web2ink.
+
 🚀 **CEO & Founder** | 🔐 **Cybersecurity Specialist** | 🔧 **Code Customizer** | 💻 **Serial Tech Entrepreneur**
 
 Building multiple IT-based businesses: **SaaS products, template marketplaces, design services, and web tooling.**
